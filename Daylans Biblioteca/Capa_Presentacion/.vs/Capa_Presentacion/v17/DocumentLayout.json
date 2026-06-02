@@ -1,0 +1,261 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Daylans Biblioteca\\Capa_Presentacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|D:\\Daylans Biblioteca\\Capa_Presentacion\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|D:\\Daylans Biblioteca\\Capa_Presentacion\\formprestamos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|solutionrelative:formprestamos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23522D4-A92A-4C88-B3F7-F84BDAFEED30}|..\\Capa_Datos\\Capa_Datos.csproj|d:\\daylans biblioteca\\capa_datos\\detalleprestamodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|d:\\daylans biblioteca\\capa_presentacion\\forminvitados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|solutionrelative:forminvitados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|D:\\Daylans Biblioteca\\Capa_Presentacion\\report1.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|solutionrelative:report1.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|D:\\Daylans Biblioteca\\Capa_Presentacion\\reportefactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|solutionrelative:reportefactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|D:\\Daylans Biblioteca\\Capa_Presentacion\\reportefactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|solutionrelative:reportefactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|D:\\Daylans Biblioteca\\Capa_Presentacion\\formprestamos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|solutionrelative:formprestamos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|D:\\Daylans Biblioteca\\Capa_Presentacion\\frmlibros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|solutionrelative:frmlibros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|D:\\Daylans Biblioteca\\Capa_Presentacion\\entrarsistemausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|solutionrelative:entrarsistemausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|D:\\Daylans Biblioteca\\Capa_Presentacion\\frmbuscarlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|solutionrelative:frmbuscarlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|D:\\Daylans Biblioteca\\Capa_Presentacion\\frmlectores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|solutionrelative:frmlectores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|D:\\Daylans Biblioteca\\Capa_Presentacion\\frmbuscarlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|solutionrelative:frmbuscarlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23522D4-A92A-4C88-B3F7-F84BDAFEED30}|..\\Capa_Datos\\Capa_Datos.csproj|d:\\daylans biblioteca\\capa_datos\\prestamodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|D:\\Daylans Biblioteca\\Capa_Presentacion\\frmlectores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF234CC0-7783-4893-AC1F-27B8969F915C}|Capa_Presentacion.csproj|solutionrelative:frmlectores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 252,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmLibros.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FrmLibros.cs",
+              "RelativeDocumentMoniker": "FrmLibros.cs",
+              "ToolTip": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FrmLibros.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmLibros.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:00:33.837Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormPrestamos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FormPrestamos.cs",
+              "RelativeDocumentMoniker": "FormPrestamos.cs",
+              "ToolTip": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FormPrestamos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FormPrestamos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T04:14:32.795Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmLectores.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FrmLectores.cs",
+              "RelativeDocumentMoniker": "FrmLectores.cs",
+              "ToolTip": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FrmLectores.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmLectores.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:07:46.719Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmBuscarLibro.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FrmBuscarLibro.cs",
+              "RelativeDocumentMoniker": "FrmBuscarLibro.cs",
+              "ToolTip": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FrmBuscarLibro.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmBuscarLibro.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T12:19:04.766Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EntrarSistemaUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Daylans Biblioteca\\Capa_Presentacion\\EntrarSistemaUsuario.cs",
+              "RelativeDocumentMoniker": "EntrarSistemaUsuario.cs",
+              "ToolTip": "D:\\Daylans Biblioteca\\Capa_Presentacion\\EntrarSistemaUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "EntrarSistemaUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T12:21:22.074Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReporteFactura.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Daylans Biblioteca\\Capa_Presentacion\\ReporteFactura.cs",
+              "RelativeDocumentMoniker": "ReporteFactura.cs",
+              "ToolTip": "D:\\Daylans Biblioteca\\Capa_Presentacion\\ReporteFactura.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ReporteFactura.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T04:25:53.611Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormInvitados.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FormInvitados.cs",
+              "RelativeDocumentMoniker": "FormInvitados.cs",
+              "ToolTip": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FormInvitados.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FormInvitados.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:29:12.513Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Daylans Biblioteca\\Capa_Presentacion\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "D:\\Daylans Biblioteca\\Capa_Presentacion\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwAcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-14T15:14:20.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReporteFactura.cs",
+              "DocumentMoniker": "D:\\Daylans Biblioteca\\Capa_Presentacion\\ReporteFactura.cs",
+              "RelativeDocumentMoniker": "ReporteFactura.cs",
+              "ToolTip": "D:\\Daylans Biblioteca\\Capa_Presentacion\\ReporteFactura.cs",
+              "RelativeToolTip": "ReporteFactura.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T14:54:52.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Report1.rdlc [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Daylans Biblioteca\\Capa_Presentacion\\Report1.rdlc",
+              "RelativeDocumentMoniker": "Report1.rdlc",
+              "ToolTip": "D:\\Daylans Biblioteca\\Capa_Presentacion\\Report1.rdlc [Dise\u00F1o]",
+              "RelativeToolTip": "Report1.rdlc [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2026-04-09T12:19:57.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PrestamoDAL.cs",
+              "DocumentMoniker": "D:\\Daylans Biblioteca\\Capa_Datos\\PrestamoDAL.cs",
+              "RelativeDocumentMoniker": "..\\Capa_Datos\\PrestamoDAL.cs",
+              "ToolTip": "D:\\Daylans Biblioteca\\Capa_Datos\\PrestamoDAL.cs",
+              "RelativeToolTip": "..\\Capa_Datos\\PrestamoDAL.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowD4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T19:49:41.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DetallePrestamoDAL.cs",
+              "DocumentMoniker": "D:\\Daylans Biblioteca\\Capa_Datos\\DetallePrestamoDAL.cs",
+              "RelativeDocumentMoniker": "..\\Capa_Datos\\DetallePrestamoDAL.cs",
+              "ToolTip": "D:\\Daylans Biblioteca\\Capa_Datos\\DetallePrestamoDAL.cs",
+              "RelativeToolTip": "..\\Capa_Datos\\DetallePrestamoDAL.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowCsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T19:47:58.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmBuscarLibro.cs",
+              "DocumentMoniker": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FrmBuscarLibro.cs",
+              "RelativeDocumentMoniker": "FrmBuscarLibro.cs",
+              "ToolTip": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FrmBuscarLibro.cs",
+              "RelativeToolTip": "FrmBuscarLibro.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAswGMAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T12:49:29.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormPrestamos.cs",
+              "DocumentMoniker": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FormPrestamos.cs",
+              "RelativeDocumentMoniker": "FormPrestamos.cs",
+              "ToolTip": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FormPrestamos.cs",
+              "RelativeToolTip": "FormPrestamos.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T12:25:46.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmLectores.cs",
+              "DocumentMoniker": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FrmLectores.cs",
+              "RelativeDocumentMoniker": "FrmLectores.cs",
+              "ToolTip": "D:\\Daylans Biblioteca\\Capa_Presentacion\\FrmLectores.cs",
+              "RelativeToolTip": "FrmLectores.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAnwBgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T12:47:32.496Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

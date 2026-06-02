@@ -1,0 +1,243 @@
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\Capa_Entidades.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\EnvDTE.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\stdole.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\Capa_Entidades.pdb
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\obj\Debug\Capa_Datos.csproj.Up2Date
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Mis trabajos C#\JulioJunniorBiblioteca\Capa_Datos\obj\Debug\Capa_Datos.pdb
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\Capa_Entidades.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\EnvDTE.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\Capa_Entidades.pdb
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\obj\Debug\Capa_Datos.csproj.Up2Date
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Users\dylan\OneDrive\Documents\Isaac Biblioteca\Capa_Datos\obj\Debug\Capa_Datos.pdb
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\Capa_Datos.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\Capa_Datos.pdb
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\Capa_Entidades.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\EnvDTE.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\stdole.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\Capa_Entidades.pdb
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Isaac Biblioteca\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+D:\Isaac Biblioteca\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+D:\Isaac Biblioteca\Capa_Datos\obj\Debug\Capa_Datos.csproj.Up2Date
+D:\Isaac Biblioteca\Capa_Datos\obj\Debug\Capa_Datos.dll
+D:\Isaac Biblioteca\Capa_Datos\obj\Debug\Capa_Datos.pdb
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\Capa_Datos.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\Capa_Datos.pdb
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\Capa_Entidades.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\EnvDTE.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\stdole.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\Capa_Entidades.pdb
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Daylans Biblioteca\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+D:\Daylans Biblioteca\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+D:\Daylans Biblioteca\Capa_Datos\obj\Debug\Capa_Datos.csproj.Up2Date
+D:\Daylans Biblioteca\Capa_Datos\obj\Debug\Capa_Datos.dll
+D:\Daylans Biblioteca\Capa_Datos\obj\Debug\Capa_Datos.pdb
